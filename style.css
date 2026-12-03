@@ -1,0 +1,227 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #292524;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.formulario-container {
+    width: 52%;
+    padding: 48px 64px;
+    background-color: #ffffff;
+}
+
+h1 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.descricao {
+    font-size: 14px;
+    color: #57534e;
+    margin-bottom: 40px;
+}
+
+h2 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form > label {
+    font-size: 14px;
+    color: #57534e;
+    margin-bottom: 6px;
+}
+
+input, select {
+    width: 100%;
+    height: 48px;
+    padding: 12px 16px;
+    border: 1px solid #d6d3d1;
+    border-radius: 8px;
+    background-color: #ffffff;
+    font-size: 14px;
+    color: #292524;
+    outline: none;
+    margin-bottom: 20px;
+}
+
+input:focus, select:focus {
+    border-color: #f3541c;
+    box-shadow: 0 0 0 2px #f3541c20;
+}
+
+input::placeholder {
+    color: #78716c;
+}
+
+
+.erro {
+    color: #dc2626;
+    font-size: 12px;
+    display: none;
+    margin-top: -16px;
+    margin-bottom: 16px;
+}
+
+.erro:not(:empty) {
+    display: block;
+}
+
+.campo-invalido {
+    border-color: #dc2626;
+}
+
+
+.termos {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 24px;
+    margin-bottom: 48px;
+}
+
+.termos input {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    margin: 3px 0 0;
+    accent-color: #e43a12;
+    cursor: pointer;
+}
+
+.termos label {
+    font-size: 14px;
+    color: #57534e;
+    line-height: 1.6;
+}
+
+.termos span {
+    color: #e43a12;
+    font-weight: 500;
+}
+
+
+.botoes {
+    display: flex;
+    justify-content: flex-end;
+    gap: 16px;
+}
+
+button {
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.cancelar {
+    background-color: #ffffff;
+    border: 1px solid #e43a12;
+    color: #e43a12;
+}
+
+.cancelar:hover {
+    background-color: #fff1eb;
+}
+
+.inscricao {
+    background-color: #e43a12;
+    border: 1px solid #e43a12;
+    color: #ffffff;
+}
+
+.inscricao:hover {
+    background-color: #c72e0e;
+}
+
+
+.painel-lateral {
+    width: 48%;
+    height: 100vh;
+    background-color: #2135a6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    padding: 48px;
+    position: sticky;
+    top: 0;
+}
+
+.ilustracao {
+    width: 100%;
+    max-width: 440px;
+    height: auto;
+}
+
+.logos {
+    width: 220px;
+    max-width: 80%;
+    height: auto;
+}
+
+
+@media (max-width: 900px) {
+    .formulario-container {
+        padding: 32px;
+    }
+
+    .painel-lateral {
+        padding: 24px;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column-reverse;
+    }
+
+    .formulario-container {
+        width: 100%;
+        padding: 24px;
+    }
+
+    .painel-lateral {
+        width: 100%;
+        height: auto;
+        position: static;
+        padding: 32px;
+        gap: 24px;
+    }
+
+    .ilustracao {
+        max-width: 230px;
+    }
+
+    .logos {
+        width: 150px;
+    }
+
+    .botoes button {
+        flex: 1;
+    }
+}
