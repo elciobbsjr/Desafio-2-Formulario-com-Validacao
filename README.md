@@ -64,5 +64,5 @@ A aplicação consiste em uma interface de formulário de cadastro que verifica 
 
 Desenvolvido em dupla por:
 
-- **Élcio J.** — [@elciobbsjr](https://github.com/elciobbsjr)
-- **[Nome da Dupla]** — [GitHub](https://github.com)
+- **ÉLCIO B. B. SANTOS JR** — [@elciobbsjr](https://github.com/elciobbsjr)
+- **[ANA CLARA DE SOUZA SILVA]** — [@clarinha0509souza-boop](https://github.com)
