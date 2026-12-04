@@ -65,4 +65,4 @@ A aplicação consiste em uma interface de formulário de cadastro que verifica 
 Desenvolvido em dupla por:
 
 - **ÉLCIO B. B. SANTOS JR** — [@elciobbsjr](https://github.com/elciobbsjr)
-- **[ANA CLARA DE SOUZA SILVA]** — [@clarinha0509souza-boop](https://github.com)
+- **[ANA CLARA DE SOUZA SILVA]** — [@clarinha0509souza-boop](https://github.com/clarinha0509souza-boop)
