@@ -1,23 +1,23 @@
-console.log("JavaScript carregado com sucesso!");
+const formulario = document.getElementById("registrationForm");
 
-
-const formulario = document.getElementById("formulario");
-
-const nome = document.getElementById("nome");
+const nome = document.getElementById("fullName");
 const email = document.getElementById("email");
 const cpf = document.getElementById("cpf");
-const telefone = document.getElementById("telefone");
+const telefone = document.getElementById("phone");
+const status = document.getElementById("formStatus");
 
 // Exibir mensagem de erro
 function mostrarErro(campo, idErro, mensagem) {
     document.getElementById(idErro).textContent = mensagem;
-    campo.classList.add("campo-invalido");
+    campo.classList.add("is-invalid");
+    campo.setAttribute("aria-invalid", "true");
 }
 
 // Remover mensagem de erro
 function limparErro(campo, idErro) {
     document.getElementById(idErro).textContent = "";
-    campo.classList.remove("campo-invalido");
+    campo.classList.remove("is-invalid");
+    campo.setAttribute("aria-invalid", "false");
 }
 
 // Validar nome completo
@@ -144,6 +144,12 @@ telefone.addEventListener("input", function () {
     telefone.value = valor;
 });
 
+// Remover o resultado anterior ao editar qualquer campo
+formulario.addEventListener("input", () => {
+    status.textContent = "";
+    status.classList.remove("error");
+});
+
 // Validar ao sair de cada campo
 nome.addEventListener("blur", validarNome);
 email.addEventListener("blur", validarEmail);
@@ -165,16 +171,23 @@ formulario.addEventListener("submit", function (evento) {
         cpfValido &&
         telefoneValido
     ) {
-        alert("Todos os dados foram preenchidos corretamente!");
+        status.textContent = "Dados validados com sucesso! Esta é uma demonstração; nenhuma inscrição foi enviada.";
+        status.classList.remove("error");
+    } else {
+        status.textContent = "Revise os campos indicados antes de continuar.";
+        status.classList.add("error");
+        formulario.querySelector(".is-invalid")?.focus();
     }
 });
 
-// Limpar mensagens ao clicar em Cancelar
+// Limpar mensagens ao redefinir o formulário
 formulario.addEventListener("reset", function () {
     limparErro(nome, "erroNome");
     limparErro(email, "erroEmail");
     limparErro(cpf, "erroCpf");
     limparErro(telefone, "erroTelefone");
+    status.textContent = "";
+    status.classList.remove("error");
 });
 
 
