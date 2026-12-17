@@ -2,6 +2,10 @@
 
 Projeto desenvolvido em dupla na trilha de **Desenvolvimento Front-end** do Programa Trilhas Inova 3. A aplicação simula a inscrição de um participante e demonstra como combinar HTML semântico, CSS responsivo e validação no navegador.
 
+## Demonstração publicada
+
+[Acesse o formulário de demonstração](https://elciobbsjr.github.io/portfolio-trilhas/demo/formulario/index.html), hospedado no GitHub Pages do portfólio profissional.
+
 ## Funcionalidades
 
 - Formulário responsivo de inscrição, com mensagens de erro próximas ao campo correspondente.
